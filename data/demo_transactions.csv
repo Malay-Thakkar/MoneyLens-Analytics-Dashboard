@@ -1,0 +1,50 @@
+date,bank_code,description,withdrawal,deposit,category_name,transaction_type,remark
+2025-04-01,OTHER,DEMO SALARY CREDIT,0,48000,Salary,CREDIT,Sample monthly income
+2025-04-05,OTHER,DEMO MARKET PURCHASE,3200,0,Food & Dining,DEBIT,Sample household groceries
+2025-04-10,OTHER,DEMO INDEX FUND SIP,6000,0,Investment,TRANSFER,Sample monthly investment
+2025-04-30,OTHER,DEMO DEPOSIT INTEREST,0,350,Investment Return,CREDIT,Sample investment return
+2025-06-01,OTHER,DEMO SALARY CREDIT,0,48000,Salary,CREDIT,Sample monthly income
+2025-06-05,OTHER,DEMO UTILITY PAYMENT,2400,0,Bills & Utilities,DEBIT,Sample household bill
+2025-06-10,OTHER,DEMO INDEX FUND SIP,6000,0,Investment,TRANSFER,Sample monthly investment
+2025-07-01,OTHER,DEMO SALARY CREDIT,0,48000,Salary,CREDIT,Sample monthly income
+2025-07-05,OTHER,DEMO MARKET PURCHASE,2850,0,Food & Dining,DEBIT,Sample household groceries
+2025-07-10,OTHER,DEMO INDEX FUND SIP,6000,0,Investment,TRANSFER,Sample monthly investment
+2025-07-31,OTHER,DEMO DEPOSIT INTEREST,0,375,Investment Return,CREDIT,Sample investment return
+2025-09-01,OTHER,DEMO SALARY CREDIT,0,48000,Salary,CREDIT,Sample monthly income
+2025-09-05,OTHER,DEMO ONLINE PURCHASE,4100,0,Shopping,DEBIT,Sample shopping expense
+2025-09-10,OTHER,DEMO INDEX FUND SIP,6000,0,Investment,TRANSFER,Sample monthly investment
+2025-10-01,OTHER,DEMO SALARY CREDIT,0,48000,Salary,CREDIT,Sample monthly income
+2025-10-05,OTHER,DEMO UTILITY PAYMENT,2250,0,Bills & Utilities,DEBIT,Sample household bill
+2025-10-10,OTHER,DEMO INDEX FUND SIP,6000,0,Investment,TRANSFER,Sample monthly investment
+2025-10-31,OTHER,DEMO DEPOSIT INTEREST,0,400,Investment Return,CREDIT,Sample investment return
+2025-12-01,OTHER,DEMO SALARY CREDIT,0,48000,Salary,CREDIT,Sample monthly income
+2025-12-05,OTHER,DEMO MARKET PURCHASE,3500,0,Food & Dining,DEBIT,Sample household groceries
+2025-12-10,OTHER,DEMO INDEX FUND SIP,6000,0,Investment,TRANSFER,Sample monthly investment
+2026-01-01,OTHER,DEMO SALARY CREDIT,0,48000,Salary,CREDIT,Sample monthly income
+2026-01-05,OTHER,DEMO ONLINE PURCHASE,2750,0,Shopping,DEBIT,Sample shopping expense
+2026-01-10,OTHER,DEMO INDEX FUND SIP,6000,0,Investment,TRANSFER,Sample monthly investment
+2026-03-01,OTHER,DEMO SALARY CREDIT,0,48000,Salary,CREDIT,Sample monthly income
+2026-03-05,OTHER,DEMO UTILITY PAYMENT,2600,0,Bills & Utilities,DEBIT,Sample household bill
+2026-03-10,OTHER,DEMO INDEX FUND SIP,6000,0,Investment,TRANSFER,Sample monthly investment
+2026-03-31,OTHER,DEMO DEPOSIT INTEREST,0,425,Investment Return,CREDIT,Sample investment return
+2026-04-01,OTHER,DEMO SALARY CREDIT,0,50000,Salary,CREDIT,Sample monthly income
+2026-04-05,OTHER,DEMO MARKET PURCHASE,3300,0,Food & Dining,DEBIT,Sample household groceries
+2026-04-10,OTHER,DEMO INDEX FUND SIP,6500,0,Investment,TRANSFER,Sample monthly investment
+2026-06-01,OTHER,DEMO SALARY CREDIT,0,50000,Salary,CREDIT,Sample monthly income
+2026-06-05,OTHER,DEMO UTILITY PAYMENT,2450,0,Bills & Utilities,DEBIT,Sample household bill
+2026-06-10,OTHER,DEMO INDEX FUND SIP,6500,0,Investment,TRANSFER,Sample monthly investment
+2026-06-30,OTHER,DEMO DEPOSIT INTEREST,0,450,Investment Return,CREDIT,Sample investment return
+2026-08-01,OTHER,DEMO SALARY CREDIT,0,50000,Salary,CREDIT,Sample monthly income
+2026-08-05,OTHER,DEMO ONLINE PURCHASE,3900,0,Shopping,DEBIT,Sample shopping expense
+2026-08-10,OTHER,DEMO INDEX FUND SIP,6500,0,Investment,TRANSFER,Sample monthly investment
+2026-09-01,OTHER,DEMO SALARY CREDIT,0,50000,Salary,CREDIT,Sample monthly income
+2026-09-05,OTHER,DEMO MARKET PURCHASE,3100,0,Food & Dining,DEBIT,Sample household groceries
+2026-09-10,OTHER,DEMO INDEX FUND SIP,6500,0,Investment,TRANSFER,Sample monthly investment
+2026-09-30,OTHER,DEMO DEPOSIT INTEREST,0,475,Investment Return,CREDIT,Sample investment return
+2026-11-01,OTHER,DEMO SALARY CREDIT,0,50000,Salary,CREDIT,Sample monthly income
+2026-11-05,OTHER,DEMO UTILITY PAYMENT,2550,0,Bills & Utilities,DEBIT,Sample household bill
+2026-11-10,OTHER,DEMO INDEX FUND SIP,6500,0,Investment,TRANSFER,Sample monthly investment
+2026-11-30,OTHER,DEMO DEPOSIT INTEREST,0,500,Investment Return,CREDIT,Sample investment return
+2026-12-01,OTHER,DEMO SALARY CREDIT,0,50000,Salary,CREDIT,Sample monthly income
+2026-12-05,OTHER,DEMO MARKET PURCHASE,3600,0,Food & Dining,DEBIT,Sample household groceries
+2026-12-10,OTHER,DEMO INDEX FUND SIP,6500,0,Investment,TRANSFER,Sample monthly investment

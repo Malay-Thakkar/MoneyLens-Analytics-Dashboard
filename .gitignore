@@ -1,0 +1,11 @@
+# Local financial data and imported statements
+/data/platform.db
+/data/platform.db-*
+/uploads/*
+/pdfs/*
+/logs/*
+
+# Generated artifacts
+/exports/*
+__pycache__/
+*.py[cod]
